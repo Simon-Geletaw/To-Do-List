@@ -33,8 +33,7 @@ public class connect_to_db {
                 ls.setCenter(text1);}
                 else{
                     Text text1=new Text("User Name or Password not Correct");
-                    text1.setStyle("-fx-font-size:15px");
-                    text1.s
+                    text1.setStyle("-fx-font-size:14px");
                     ls.setBottom(text1);
                 }
 
